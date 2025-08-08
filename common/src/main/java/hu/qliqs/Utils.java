@@ -39,7 +39,7 @@ public class Utils {
             InputStream bufferedIn = new BufferedInputStream(inputStream);
             ServerApi.playSoundOnce(bufferedIn,new AudioSettings(EChannels.STEREO,64000,22050,(byte)5), PlaybackConfig.defaultUI(1,1,0),players,(player, l, eSoundPlaybackStatus) -> {},null,statusResult -> {System.out.println(statusResult.message());});
         } catch (Exception e) {
-            throw new RuntimeException(e);
+            e.printStackTrace();
         }
     }
 
