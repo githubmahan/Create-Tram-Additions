@@ -37,7 +37,7 @@ side = "BOTH"
 [[dependencies.tram_additions]]
 modId="create"
 mandatory=true
-versionRange="[0.5.1.f,)"
+versionRange="[6.0.5.f,)"
 ordering="NONE"
 side="BOTH"
 
