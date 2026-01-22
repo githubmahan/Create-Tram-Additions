@@ -8,11 +8,9 @@ import de.mrjulsen.dragnsounds.core.data.PlaybackConfig;
 import de.mrjulsen.dragnsounds.core.ffmpeg.AudioSettings;
 import de.mrjulsen.dragnsounds.core.ffmpeg.EChannels;
 import hu.qliqs.config.ModServerConfig;
-import com.simibubi.create.foundation.utility.Pair;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.sounds.SoundEvent;
-
+import net.createmod.catnip.data.Pair;
 import javax.sound.sampled.*;
 import java.io.BufferedInputStream;
 import java.io.InputStream;

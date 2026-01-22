@@ -35,11 +35,11 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.tram_additions]]
-modId="create"
-mandatory=true
-versionRange="[0.5.1.f,)"
-ordering="NONE"
-side="BOTH"
+modId = "create"
+mandatory = true
+versionRange = "6.0.7,)"
+ordering = "BEFORE"
+side = "BOTH"
 
 [[dependencies.tram_additions]]
 modId="createrailwaysnavigator"
