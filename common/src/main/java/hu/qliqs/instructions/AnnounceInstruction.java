@@ -1,17 +1,18 @@
 package hu.qliqs.instructions;
 
 import com.simibubi.create.content.trains.entity.Train;
+import com.simibubi.create.content.trains.graph.DiscoveredPath;
 import com.simibubi.create.content.trains.schedule.Schedule;
 import com.simibubi.create.content.trains.schedule.ScheduleRuntime;
 import com.simibubi.create.content.trains.schedule.destination.DestinationInstruction;
 import com.simibubi.create.content.trains.schedule.destination.ScheduleInstruction;
 import com.simibubi.create.foundation.gui.ModularGuiLineBuilder;
-import com.simibubi.create.foundation.utility.Pair;
 import hu.qliqs.ICustomExecutableInstruction;
 import hu.qliqs.TramAdditions;
 import hu.qliqs.Utils;
 import hu.qliqs.mixin_interfaces.TrainACInterface;
 import hu.qliqs.mixin.AccessorScheduleRuntime;
+import net.createmod.catnip.data.Pair;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
 import net.minecraft.network.chat.Component;
@@ -19,6 +20,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.Level;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -50,8 +53,13 @@ public class AnnounceInstruction extends ScheduleInstruction implements ICustomE
     }
 
     @Override
+    public @Nullable DiscoveredPath start(ScheduleRuntime scheduleRuntime, Level level) {
+        return null;
+    }
+
+    @Override
     public Pair<ItemStack, Component> getSummary() {
-        return Pair.of(new ItemStack(Items.NOTE_BLOCK), Component.literal("Announce Message"));
+            return Pair.of(new ItemStack(Items.NOTE_BLOCK), Component.literal("Announce Message"));
     }
 
     @Override
