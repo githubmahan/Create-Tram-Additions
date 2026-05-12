@@ -1,17 +1,17 @@
 modLoader = "javafml"
 loaderVersion = "[47,)"
-issueTrackerURL = "https://github.com/neebooo/Create-Tram-Additions/issues"
+issueTrackerURL = "https://github.com/githubmahan/Create-Tram-Additions/issues"
 license = "GNU General Public License v3.0"
 
 [[mods]]
 modId = "tram_additions"
 version = "${version}"
-displayName = "Tram Additions"
-authors = "qliqs"
+displayName = "Tram Additions Unofficial"
+authors = "qliqs, sebs3054"
 description = '''
-A mod that adds on-board announcements on the trains.
+A mod that adds on-board announcements on the trains. [Unofficial]
 '''
-logoFile = "assets/create_tram_additions/icon.png"
+logoFile = "assets/tram_additions/icon.png"
 
 [[dependencies.tram_additions]]
 modId = "forge"
@@ -44,13 +44,13 @@ side = "BOTH"
 [[dependencies.tram_additions]]
 modId="createrailwaysnavigator"
 mandatory = true
-versionRange = "[1.20.1-beta-0.8.0,)"
+versionRange = "[1.20.1-beta-0.9.0,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.tram_additions]]
 modId="dragnsounds"
 mandatory=true
-versionRange="[1.20.1-beta-0.2.1,)"
+versionRange="[1.20.1-alpha-0.2.2, 1.20.1-beta), [1.20.1-beta-0.2.2, )"
 ordering="NONE"
 side="BOTH"

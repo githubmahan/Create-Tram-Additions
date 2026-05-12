@@ -1,0 +1,8 @@
+{
+  "tram_additions.schedule.instruction.announcemessage": "Ohlaš zprávu",
+  "tram_additions.schedule.instruction.nextstationinfo": "Informace o další stanici",
+  "tram_additions.schedule.instruction.setlanguage": "Nastavit jazyk oznámení",
+  "tram_additions.schedule.instruction.setdefaultnextstopannouncement": "Nastavit výchozí hlášení příští zastávky",
+  "creativetab.tram_additions_tab": "Tram Additions",
+  "block.tram_additions.floor_block": "Podlaha"
+}

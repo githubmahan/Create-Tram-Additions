@@ -7,6 +7,7 @@ import com.simibubi.create.content.trains.schedule.ScheduleRuntime;
 import com.simibubi.create.content.trains.schedule.destination.DestinationInstruction;
 import com.simibubi.create.content.trains.schedule.destination.ScheduleInstruction;
 import com.simibubi.create.foundation.gui.ModularGuiLineBuilder;
+import de.mrjulsen.crn.data.schedule.instruction.PrioritizedDestinationInstruction;
 import hu.qliqs.ICustomExecutableInstruction;
 import hu.qliqs.TramAdditions;
 import hu.qliqs.Utils;
@@ -95,12 +96,32 @@ public class AnnounceInstruction extends ScheduleInstruction implements ICustomE
         runtime.currentEntry++;
     }
 
+    //    private String getCurrentStop(Train train ){
+//        Schedule schedule = train.runtime.getSchedule();
+//        if (train.getCurrentStation() == null ){
+//            int startIndex = train.runtime.currentEntry - 1;
+//            for (int i = startIndex; i >= 0; i--) {
+//                if (schedule.entries.get(i).instruction instanceof  DestinationInstruction) {
+//                    return schedule.entries.get(i).instruction.getData().getString("Text");
+//                }
+//            }
+//            return "Error";
+//        }
+//        return train.getCurrentStation().name;
+//    }
+
     private String getCurrentStop(Train train ){
         Schedule schedule = train.runtime.getSchedule();
         if (train.getCurrentStation() == null ){
             int startIndex = train.runtime.currentEntry - 1;
             for (int i = startIndex; i >= 0; i--) {
-                if (schedule.entries.get(i).instruction instanceof  DestinationInstruction) {
+                Object instruction = schedule.entries.get(i).instruction;
+
+                if (instruction instanceof PrioritizedDestinationInstruction pdi) {
+                    return pdi.getFilter();
+                }
+
+                if (instruction instanceof DestinationInstruction) {
                     return schedule.entries.get(i).instruction.getData().getString("Text");
                 }
             }
@@ -109,19 +130,50 @@ public class AnnounceInstruction extends ScheduleInstruction implements ICustomE
         return train.getCurrentStation().name;
     }
 
+//    public static String getNextStop(Train train) {
+//        Schedule schedule = train.runtime.getSchedule();
+//        int startIndex = train.runtime.currentEntry;
+//        for (int i = startIndex; i < schedule.entries.size(); i++) {
+//            if (schedule.entries.get(i).instruction instanceof DestinationInstruction) {
+//                return schedule.entries.get(i).instruction.getData().getString("Text");
+//            }
+//        }
+//        for (int i = 0; i < schedule.entries.size(); i++) {
+//            if (schedule.entries.get(i).instruction instanceof DestinationInstruction) {
+//                return schedule.entries.get(i).instruction.getData().getString("Text");
+//            }
+//        }
+//        return "Nowhere";
+//    }
+
     public static String getNextStop(Train train) {
         Schedule schedule = train.runtime.getSchedule();
         int startIndex = train.runtime.currentEntry;
+
         for (int i = startIndex; i < schedule.entries.size(); i++) {
-            if (schedule.entries.get(i).instruction instanceof DestinationInstruction) {
+            Object instruction = schedule.entries.get(i).instruction;
+
+            if (instruction instanceof PrioritizedDestinationInstruction pdi) {
+                return pdi.getFilter();
+            }
+
+            if (instruction instanceof DestinationInstruction) {
                 return schedule.entries.get(i).instruction.getData().getString("Text");
             }
         }
+
         for (int i = 0; i < schedule.entries.size(); i++) {
-            if (schedule.entries.get(i).instruction instanceof DestinationInstruction) {
+            Object instruction = schedule.entries.get(i).instruction;
+
+            if (instruction instanceof PrioritizedDestinationInstruction pdi) {
+                return pdi.getFilter();
+            }
+
+            if (instruction instanceof DestinationInstruction) {
                 return schedule.entries.get(i).instruction.getData().getString("Text");
             }
         }
+
         return "Nowhere";
     }
 }

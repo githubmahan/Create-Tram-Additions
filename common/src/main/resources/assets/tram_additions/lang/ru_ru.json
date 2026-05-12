@@ -1,0 +1,8 @@
+{
+  "tram_additions.schedule.instruction.announcemessage": "Озвучить оповещение",
+  "tram_additions.schedule.instruction.nextstationinfo": "Информация о следующей станции",
+  "tram_additions.schedule.instruction.setlanguage": "Изменить язык оповещений",
+  "tram_additions.schedule.instruction.setdefaultnextstopannouncement": "Установить оповещение о следующей остановке по умолчанию",
+  "creativetab.tram_additions_tab": "Tram Additions",
+  "block.tram_additions.floor_block": "Блок трамвайного пола"
+}

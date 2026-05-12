@@ -1,0 +1,9 @@
+
+{
+  "tram_additions.schedule.instruction.announcemessage": "Mesaj gönder",
+  "tram_additions.schedule.instruction.nextstationinfo": "Gelecek istasyon bilgisi",
+  "tram_additions.schedule.instruction.setlanguage": "Dili seç",
+  "tram_additions.schedule.instruction.setdefaultnextstopannouncement": "Varsayılan sonraki istasyon anonsunu ayarlat",
+  "creativetab.tram_additions_tab": "Tram Additions",
+  "block.tram_additions.floor_block": "Tramvay zemin bloğu"
+}

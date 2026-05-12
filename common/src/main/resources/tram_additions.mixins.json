@@ -3,6 +3,7 @@
   "package": "hu.qliqs.mixin",
   "compatibilityLevel": "JAVA_17",
   "minVersion": "0.8",
+  "plugin": "com.llamalad7.mixinextras.platform.forge.MixinExtrasConfigPlugin",
   "client": [
   ],
   "mixins": [
