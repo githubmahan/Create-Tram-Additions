@@ -2,6 +2,7 @@
   "tram_additions.schedule.instruction.announcemessage": "Üzenet bemondása",
   "tram_additions.schedule.instruction.nextstationinfo": "Következő megálló infó",
   "tram_additions.schedule.instruction.setlanguage": "Bemondó nyelv kiválasztása",
+  "tram_additions.schedule.instruction.setdefaultnextstopannouncement": "Alapértelmezett következő megálló bemondás beállítása",
   "creativetab.tram_additions_tab": "Tram Additions",
   "block.tram_additions.floor_block": "Padló Block"
 }

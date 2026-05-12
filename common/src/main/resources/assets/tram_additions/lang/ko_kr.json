@@ -1,0 +1,8 @@
+{
+  "tram_additions.schedule.instruction.announcemessage": "방송 메시지",
+  "tram_additions.schedule.instruction.nextstationinfo": "다음 역 방송",
+  "tram_additions.schedule.instruction.setlanguage": "안내 방송 언어 설정",
+  "tram_additions.schedule.instruction.setdefaultnextstopannouncement": "기본 다음 역 방송 설정",
+  "creativetab.tram_additions_tab": "Tram Additions",
+  "block.tram_additions.floor_block": "바닥 블록"
+}

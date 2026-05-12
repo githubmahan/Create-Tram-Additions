@@ -69,9 +69,9 @@ public class MessageMaker {
 
         stationName = makeStationName(stationName);
 
-        if (arrived) {
-            return "%s.".formatted(stationName);
-        }
+//        if (arrived) {
+//            return "%s.".formatted(stationName);
+//        }
 
         TrainACInterface trainAC = ((TrainACInterface) train);
 

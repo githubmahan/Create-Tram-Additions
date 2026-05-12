@@ -2,6 +2,7 @@
   "tram_additions.schedule.instruction.announcemessage": "Оголосити повідомлення",
   "tram_additions.schedule.instruction.nextstationinfo": "Інформація про наступну станцію",
   "tram_additions.schedule.instruction.setlanguage": "Змінити мову повідомлень",
+  "tram_additions.schedule.instruction.setdefaultnextstopannouncement": "Встановити стандартне оголошення наступної зупинки",
   "creativetab.tram_additions_tab": "Tram Additions",
   "block.tram_additions.floor_block": "Блок підлоги"
 }
